@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(esp CXX)
+add_library(esp SHARED esp.cpp)
+target_link_libraries(esp log)
+set_target_properties(esp PROPERTIES PREFIX "lib" OUTPUT_NAME "esp")
