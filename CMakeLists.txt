@@ -1,6 +1,0 @@
-cmake_minimum_required(VERSION 3.22)
-project(esp CXX)
-add_library(esp SHARED esp.cpp)
-target_link_libraries(esp log android)
-target_compile_options(esp PRIVATE -O2 -static-libstdc++ -fvisibility=hidden)
-set_target_properties(esp PROPERTIES PREFIX "lib" OUTPUT_NAME "esp")
